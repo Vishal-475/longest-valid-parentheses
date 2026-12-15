@@ -13,3 +13,8 @@ def longestValidParentheses(s):
                 max_len = max(max_len, i - stack[-1])
 
     return max_len
+
+
+if __name__ == "__main__":
+    s = input("Enter parentheses string: ").strip()
+    print(longestValidParentheses(s))
